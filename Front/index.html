@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mahin Jeldes Vergara - Psicopedagoga</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header id="inicio">
+        <nav class="menu-navegacion">
+            <div class="logo">
+                <a href="#inicio">Mahin J. V.</a>
+            </div>
+            <ul class="enlaces-nav">
+                <li><a href="#sobre-mi">Sobre Mí</a></li>
+                <li><a href="#certificaciones">Formación</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#reservar-hora" class="btn-nav">Agendar Hora</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+
+        <div class="hero-container">
+            <div class="hero-contenido">
+                <h1>Mahin Jeldes Vergara</h1>
+                <h2>Psicopedagoga Educacional</h2>
+                <p>Estrategias de aprendizaje didácticas y personalizadas para el desarrollo integral.</p>
+                <a href="#reservar-hora" class="btn-principal">Agendar Hora</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="sobre-mi">
+        <h2>Sobre Mí</h2>
+        <div class="sobre-mi-layout">
+            <div class="sobre-mi-imagen">
+                <img src="img/Sobre mi.jpg" alt="Mahin trabajando con material didáctico">
+            </div>
+            <div class="metodologia-grid">
+                <div class="metodologia-item">
+                    <h3>Enfoque Empático</h3>
+                    <p>Procesos adaptados a las necesidades y ritmos individuales de cada estudiante, fomentando un espacio seguro de aprendizaje.</p>
+                </div>
+                <div class="metodologia-item">
+                    <h3>Apoyo Escolar</h3>
+                    <p>Fortalecimiento de habilidades cognitivas, funciones ejecutivas y estrategias de estudio efectivas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="certificaciones">
+        <h2>Certificaciones</h2>
+        <p class="subtitulo-seccion">Respaldos académicos y herramientas de evaluación.</p>
+        
+        <!--Esta sección muestra una galería deslizante (carrusel) que es controlada dinámicamente mediante JavaScript.-->
+        <!--Envoltura principal que contiene los botones de control y el área visible del carrusel-->
+        
+        <div class="carrusel-envoltura">
+            <!--Botón para retroceder imágenes. JS escucha el clic en este ID para cambiar el 'transform'-->
+            <button id="btn-carrusel-prev" class="btn-carrusel">&#10094;</button>
+            <!--Contenedor que recorta lo que sobresale para mostrar solo un grupo de imágenes a la vez -->
+            <div id="carrusel-certificaciones" class="carrusel-contenedor">
+                <!--Este es el elemento que JavaScript mueve horizontalmente-->
+                <div class="carrusel-track" id="carrusel-track">
+                    <img src="img/certificación 1.png" alt="Certificado 1" class="imagen-carrusel">
+                    <img src="img/certificación 2.png" alt="Certificado 2" class="imagen-carrusel">
+                    <img src="img/certificación 3.png" alt="Certificado 3" class="imagen-carrusel">
+                    <img src="img/certificación 4.png" alt="Certificado 4" class="imagen-carrusel">
+                    <img src="img/certificación 5.png" alt="Certificado 5" class="imagen-carrusel">
+                </div>
+            </div>
+
+            <!--Botón para avanzar imágenes-->
+            <button id="btn-carrusel-next" class="btn-carrusel">&#10095;</button>
+        </div>
+    </section>
+
+    <section id="servicios">
+        <h2>Servicios</h2>
+        <p class="subtitulo-seccion">Conoce en detalle cómo podemos trabajar juntos.</p>
+        <div class="grid-tarjetas">
+            
+            <div class="tarjeta">
+                <h3>Evaluación Integral</h3>
+                <p>Un proceso de diagnóstico profundo diseñado para identificar el estilo de aprendizaje, fortalezas y áreas de mejora del estudiante a través de la aplicación de baterías estandarizadas e informes detallados.</p>
+                <a href="#contacto" class="btn-secundario btn-mas-info">Más información</a>
+            </div>
+
+            <div class="tarjeta">
+                <h3>Apoyo Psicopedagógico</h3>
+                <p>Clases personalizadas y lúdicas de 45 a 60 minutos enfocadas en potenciar las habilidades cognitivas e instrumentales (lectura, escritura, cálculo) con material didáctico específico.</p>
+                <a href="#contacto" class="btn-secundario btn-mas-info">Más información</a>
+            </div>
+
+            <div class="tarjeta">
+                <h3>Asesoría a Padres</h3>
+                <p>Espacio de guía y contención emocional para que los padres aprendan estrategias efectivas de apoyo escolar, creación de rutinas y manejo conductual en el entorno familiar.</p>
+                <a href="#contacto" class="btn-secundario btn-mas-info">Más información</a>
+            </div>
+
+        </div>
+    </section>
+
+    <hr class="divisor">
+
+    <section id="reservar-hora">
+        <h2>Reserva Hora</h2>
+        <p class="subtitulo-seccion">Sigue los pasos a continuación para coordinar tu hora.</p>
+        
+        <!--Implementa un flujo de 5 pasos. La clase "oculto" se quita o añade mediante JavaScript para simular transiciones entre pantallas sin recargar la página.-->
+        <div class="contenedor-flujo-reserva">
+            
+            <!--PASO 1: CALENDARIO-->
+            <!--Aquí JS genera dinámicamente la grilla de días y asigna clases si hay horas disponibles-->
+            <div id="paso-1-calendario" class="paso-reserva">
+                <h3>Selecciona un Día</h3>
+                
+                <div class="calendario-header">
+                    <button id="btn-mes-anterior" class="btn-icono">&lt;</button>
+                    <h4 id="mes-actual-texto">Mes y Año</h4>
+                    <button id="btn-mes-siguiente" class="btn-icono">&gt;</button>
+                </div>
+
+                <div class="calendario-dias-semana">
+                    <span>Lun</span><span>Mar</span><span>Mié</span><span>Jue</span><span>Vie</span><span>Sáb</span><span>Dom</span>
+                </div>
+
+                <!--Contenedor vacío donde JS inyectará los divs de los días-->
+                <div id="grilla-dias" class="calendario-grilla">
+                </div>
+            </div>
+
+            <!--PASO 2: HORAS-->
+            <!--Se muestra al elegir un día válido. Inicialmente tiene la clase "oculto"-->
+            <div id="paso-2-horas" class="paso-reserva oculto">
+                <h3>Selecciona una Hora</h3>
+                <!--Muestra dinámicamente el texto del día que el usuario acaba de seleccionar-->
+                <p>Mostrando horas para: <strong id="texto-dia-seleccionado"></strong></p>
+                
+                <!--JS inyecta botones de hora aquí basándose en la disponibilidad-->
+                <div id="contenedor-horas" class="grilla-horas">
+                </div>
+                
+                <button id="btn-volver-calendario" class="btn-secundario" style="margin-top: 20px;">Volver al calendario</button>
+            </div>
+
+            <!--PASO 3: SERVICIOS-->
+            <!--Se muestra tras elegir la hora.-->
+            <div id="paso-3-servicio" class="paso-reserva oculto">
+                <h3>¿Qué servicio necesitas?</h3>
+                <p>Hora reservada: <strong id="texto-hora-seleccionada"></strong></p>
+                
+                <!--Botones predefinidos. Al hacer clic en uno, JS guarda el servicio y avanza al paso 4-->
+                <div class="grilla-servicios-reserva">
+                    <button type="button" class="btn-servicio-opcion">Evaluación Integral</button>
+                    <button type="button" class="btn-servicio-opcion">Apoyo Psicopedagógico</button>
+                    <button type="button" class="btn-servicio-opcion">Asesoría a Padres</button>
+                </div>
+
+                <button id="btn-volver-horas" class="btn-secundario" style="margin-top: 20px;">Volver a las horas</button>
+            </div>
+
+            <!--PASO 4: FORMULARIO DE DATOS-->
+            <!--Captura los datos del que reserva o su pupilo.-->
+            <div id="paso-4-formulario" class="paso-reserva oculto">
+                <h3>Completa tus Datos</h3>
+                <p>Servicio: <strong id="texto-servicio-seleccionado"></strong></p>
+                
+                <!--JS interviene el evento 'submit' de este formulario para hacer validaciones de longitud y formato antes de dar el OK-->
+                <form id="formulario-reserva">
+                    <div class="grupo-form">
+                        <label for="nombre-reserva">Nombre Completo:</label>
+                        <input type="text" id="nombre-reserva" name="nombre-reserva" placeholder="Ingresa tu nombre completo">
+                        <!--Espacio reservado para que JS inyecte el texto de error si la validación falla-->
+                        <span class="error-texto" id="error-nombre-reserva"></span>
+                    </div>
+
+                    <div class="grupo-form">
+                        <label for="telefono-reserva">Teléfono de Contacto:</label>
+                        <input type="tel" id="telefono-reserva" name="telefono-reserva" placeholder="Ej: 912345678">
+                        <span class="error-texto" id="error-telefono-reserva"></span>
+                    </div>
+
+                    <button type="submit" id="btn-confirmar-reserva" class="btn-principal">Confirmar Reserva</button>
+                    <button type="button" id="btn-volver-servicio" class="btn-secundario">Cambiar servicio</button>
+                </form>
+            </div>
+
+            <!--PASO 5: PANTALLA DE ÉXITO-->
+            <!--Pantalla final que confirma que todo el proceso ha terminado correctamente-->
+            <div id="paso-5-exito" class="paso-reserva oculto">
+                <div class="mensaje-exito-contenedor">
+                    <h3 style="font-size: 3rem; color: var(--color-exito); margin-bottom: 10px;">✓</h3>
+                    <h3>¡Reserva solicitada con éxito!</h3>
+                    <p>He recibido tu solicitud. Me pondré en contacto contigo a la brevedad para confirmar los detalles de tu cita.</p>
+                    <!--Permite reiniciar el flujo reseteando las variables y mostrando el paso 1-->
+                    <button id="btn-nueva-reserva" class="btn-secundario" style="margin-top: 20px;">Realizar otra reserva</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contacto">
+        <h2>Contacto</h2>
+        <p class="subtitulo-seccion">Si necesitas más información antes de agendar, escríbeme y te responderé lo antes posible.</p>
+        
+        <div class="contenedor-formulario">
+            <form id="formulario-contacto">
+                
+                <div class="grupo-form">
+                    <label for="nombre-contacto">Nombre:</label>
+                    <input type="text" id="nombre-contacto" name="nombre-contacto" placeholder="Tu nombre">
+                    <span class="error-texto" id="error-nombre-contacto"></span>
+                </div>
+
+                <div class="grupo-form">
+                    <label for="correo-contacto">Correo Electrónico:</label>
+                    <input type="email" id="correo-contacto" name="correo-contacto" placeholder="ejemplo@correo.com">
+                    <span class="error-texto" id="error-correo-contacto"></span>
+                </div>
+
+                <div class="grupo-form">
+                    <label for="mensaje-contacto">Tu Consulta:</label>
+                    <textarea id="mensaje-contacto" name="mensaje-contacto" rows="4" placeholder="Escribe aquí tu duda..."></textarea>
+                    <span class="error-texto" id="error-mensaje-contacto"></span>
+                </div>
+
+                <button type="submit" id="btn-enviar-contacto" class="btn-secundario">Enviar Consulta</button>
+                <div id="mensaje-exito-contacto" class="exito-texto oculto"></div>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-contenido">
+            <p><strong>Contacto:</strong> consultas@mahinpsicopedagoga.cl | +56 9 XXXX XXXX</p>
+            <p>Atención Presencial y Online</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
